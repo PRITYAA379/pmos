@@ -1,0 +1,524 @@
+<html lang="mr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>द प्रिमल ओएस | डिजिटलकॉन्फविजन्स | द ब्रीदिंग ब्लूप्रिंट</title>
+    <meta name="description" content="डिजिटलकॉन्फविजन्सच्या द प्रिमल ओएसचे अधिकृत लँडिंग पेज. मेंदूचे बायोहॅकिंग आणि श्वासाच्या विज्ञानाद्वारे उत्कृष्ट कामगिरी मिळवण्यासाठी एक व्यापक मार्गदर्शक.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&family=Lexend:wght@400;700;800;900&family=Noto+Sans+Devanagari:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body { font-family: 'Noto Sans Devanagari', 'Inter', sans-serif; background-color: #09090b; color: #f4f4f5; position: relative; overflow-x: hidden; }
+        h1, h2, h3, .font-heading { font-family: 'Lexend', 'Noto Sans Devanagari', sans-serif; font-weight: 900; letter-spacing: -0.02em; }
+        
+        .glass-card { background: rgba(24, 24, 27, 0.8); border: 1px solid #27272a; transition: all 0.3s ease; backdrop-filter: blur(10px); }
+        .glass-card:hover { border-color: #10b981; transform: translateY(-4px); }
+        
+        .gradient-text { background: linear-gradient(135deg, #10b981 0%, #34d399 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .text-3d-white {
+            text-shadow: 0 1px 0 #ccc, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3), 0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15);
+        }
+        .text-3d-emerald {
+            text-shadow: 0 1px 0 #065f46, 0 2px 0 #064e3b, 0 3px 0 #064e3b, 0 4px 0 #042f2e, 0 10px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        .massive-text { font-size: clamp(2.5rem, 8vw, 7rem); line-height: 1.1; }
+        .section-padding { padding-top: 10rem; padding-bottom: 10rem; position: relative; z-index: 10; }
+
+        @keyframes flagWave {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(2px, -2px) rotate(0.2deg); }
+        }
+
+        .animate-subtle {
+            animation: flagWave 6s ease-in-out infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: inline-block;
+            animation: marquee 40s linear infinite;
+        }
+
+        .perspective-2000 {
+            perspective: 2000px;
+        }
+        .book-3d {
+            transform: rotateY(-15deg) rotateX(10deg);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 30px 30px 60px rgba(0, 0, 0, 0.5);
+        }
+        .book-3d:hover {
+            transform: rotateY(0deg) rotateX(0deg) scale(1.05);
+            box-shadow: 0px 0px 50px rgba(16, 185, 129, 0.3);
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .geo-shadow-container {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .geo-grid {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(rgba(16, 185, 129, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(16, 185, 129, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+            mask-image: radial-gradient(circle at center, black, transparent 80%);
+        }
+
+        .flowing-blob {
+            position: absolute;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(0,0,0,0.9) 0%, rgba(9,9,11,0) 70%);
+            border-radius: 50%;
+            filter: blur(60px);
+            animation: flowShadow 25s infinite alternate ease-in-out;
+        }
+
+        .blob-1 { top: -10%; left: -10%; animation-delay: 0s; }
+        .blob-2 { bottom: -10%; right: -10%; animation-delay: -5s; background: radial-gradient(circle, rgba(16,185,129,0.05) 0%, rgba(9,9,11,0) 70%); }
+        .blob-3 { top: 40%; left: 30%; animation-delay: -10s; width: 600px; height: 600px; }
+
+        @keyframes flowShadow {
+            0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+            33% { transform: translate(10%, 20%) scale(1.1) rotate(10deg); }
+            66% { transform: translate(-5%, 15%) scale(0.9) rotate(-5deg); }
+            100% { transform: translate(15%, -10%) scale(1.2) rotate(15deg); }
+        }
+
+        #a4-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 999;
+            background: rgba(0,0,0,0.95);
+            padding: 2rem;
+            overflow-y: auto;
+        }
+        .a4-page {
+            background: white;
+            color: black;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+            font-size: 11pt;
+            line-height: 1.8;
+        }
+        @media (max-width: 210mm) {
+            .a4-page { width: 100%; min-height: auto; padding: 1.5rem; }
+        }
+
+        .head-float {
+            animation: headFloat 4s ease-in-out infinite;
+        }
+        @keyframes headFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(2deg); }
+        }
+    </style>
+
+    <!-- SEO JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Book",
+      "name": "द प्रिमल ओएस: मानवी उत्क्रांतीसाठी ब्रीदिंग ब्लूप्रिंट",
+      "description": "श्वासाचे विज्ञान आणि न्यूरल ऑप्टिमायझेशनद्वारे बायोहॅकिंग आणि वैयक्तिक उत्क्रांतीसाठी डिजिटलकॉन्फविजन्सचे एक व्यापक टूलकिट.",
+      "author": {
+        "@type": "Person",
+        "name": "प्रितम जगताप",
+        "url": "https://www.linkedin.com/in/pritam-jagtap-00010b216"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DigitalConfvisions"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "100",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://prityaa379.gumroad.com/l/mmetwp"
+      }
+    }
+    </script>
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Flowing Head Text Marquee -->
+    <div class="fixed top-20 w-full z-[90] overflow-hidden bg-zinc-950/90 backdrop-blur-xl border-y border-emerald-500/30 py-4 md:py-5 whitespace-nowrap">
+        <div class="animate-marquee font-black text-emerald-400 text-sm md:text-xl tracking-[0.25em] uppercase">
+            डिजिटलकॉन्फविजन्स सादर करत आहे द प्रिमल ओएस ब्लूप्रिंट • अधिकृत लँडिंग पेज • बायोलॉजिकल ऑप्टिमायझेशन • मानवी उत्क्रांती v2.0 • तुमची बायोलॉजी अपग्रेड करा • डिजिटलकॉन्फविजन्स सादर करत आहे द प्रिमल ओएस ब्लूप्रिंट • अधिकृत लँडिंग पेज •
+        </div>
+    </div>
+
+    <!-- Geometric Shadow Background Elements -->
+    <div class="geo-shadow-container">
+        <div class="geo-grid"></div>
+        <div class="flowing-blob blob-1"></div>
+        <div class="flowing-blob blob-2"></div>
+        <div class="flowing-blob blob-3"></div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919370933791?text=नमस्कार%20प्रितम%2C%20मला%20द%20प्रिमल%20ओएसमध्ये%20रस%20आहे.%20माझे%20काही%20प्रश्न%20आहेत%3A" class="whatsapp-float bg-[#25D366] text-white p-4 rounded-full shadow-2xl flex items-center justify-center" target="_blank">
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+    </a>
+
+    <!-- Nav -->
+    <nav class="fixed top-0 w-full z-[100] bg-zinc-950/80 backdrop-blur-xl border-b border-zinc-800">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center shadow-lg shadow-emerald-900/20">
+                        <i data-lucide="bot" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span class="font-heading font-black text-2xl tracking-tighter text-white">PRIMAL OS</span>
+                </div>
+                <div class="hidden lg:flex space-x-12 text-sm font-bold uppercase tracking-widest text-zinc-400">
+                    <a href="#about" class="hover:text-emerald-400 transition">समस्या</a>
+                    <a href="#contents" class="hover:text-emerald-400 transition">ब्लूप्रिंट</a>
+                    <a href="#brief" class="hover:text-emerald-400 transition">रिपोर्ट</a>
+                    <a href="#author" class="hover:text-emerald-400 transition">तज्ज्ञ</a>
+                </div>
+                <a href="https://prityaa379.gumroad.com/l/mmetwp" class="bg-emerald-600 text-white px-8 py-3 rounded-full text-sm font-black hover:bg-emerald-500 transition-all transform hover:scale-105 shadow-xl shadow-emerald-900/20">
+                    प्रवेश मिळवा
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative pt-56 pb-20 lg:pt-72 lg:pb-48 overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-6 relative z-10">
+            <div class="flex flex-col items-center text-center">
+                
+                <div class="relative mb-12 flex flex-col items-center head-float">
+                    <div class="absolute -inset-10 bg-emerald-500/20 blur-[100px] rounded-full"></div>
+                    <div class="relative w-40 h-40 bg-zinc-950 border border-emerald-500/30 rounded-[2.5rem] flex items-center justify-center shadow-[0_0_50px_rgba(16,185,129,0.2)] overflow-hidden">
+                        <div class="absolute inset-0 opacity-10">
+                            <svg width="100%" height="100%"><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="white" stroke-width="0.5"/></pattern><rect width="100%" height="100%" fill="url(#grid)" /></svg>
+                        </div>
+                        <i data-lucide="bot" class="w-24 h-24 text-emerald-400 relative z-10"></i>
+                        <div class="absolute top-[45%] left-[30%] w-2 h-2 bg-emerald-400 rounded-full shadow-[0_0_10px_#10b981] animate-pulse"></div>
+                        <div class="absolute top-[45%] right-[30%] w-2 h-2 bg-emerald-400 rounded-full shadow-[0_0_10px_#10b981] animate-pulse"></div>
+                    </div>
+                    <div class="mt-6 bg-emerald-500/10 border border-emerald-500/20 px-4 py-1 rounded-full">
+                        <span class="text-emerald-400 font-black text-[10px] tracking-[0.3em] uppercase">DigitalConfvisions: Primal OS</span>
+                    </div>
+                </div>
+
+                <div class="w-full max-w-6xl">
+                    <span class="inline-block px-8 py-3 mb-10 text-sm font-black tracking-[0.3em] text-emerald-400 uppercase bg-emerald-950/50 rounded-full border border-emerald-900/50">
+                        अधिकृत पुस्तक लँडिंग पेज
+                    </span>
+                    <h1 class="massive-text font-black text-white mb-12 animate-subtle text-3d-white">
+                        तुमची <span class="gradient-text">बायोलॉजी</span> अपग्रेड करा.
+                    </h1>
+                    <p class="text-2xl md:text-3xl text-zinc-400 max-w-4xl mx-auto mb-16 font-medium leading-relaxed">
+                        डिजिटलकॉन्फविजन्सचे प्रमुख पुस्तक सादर करत आहोत. श्वासाच्या विज्ञानाद्वारे तुमची सिस्टीम रीबूट करण्यासाठी आणि एलिट मानवी कामगिरी अनलॉक करण्यासाठी डिझाइन केलेली 59-पानांची ब्लूप्रिंट.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row justify-center gap-8 mb-24">
+                        <a href="https://prityaa379.gumroad.com/l/mmetwp" class="flex items-center justify-center gap-4 bg-emerald-600 text-white px-12 py-6 rounded-2xl text-2xl font-black hover:bg-emerald-700 transition transform hover:scale-105 shadow-2xl shadow-emerald-900/40">
+                            पुस्तक डाउनलोड करा <i data-lucide="arrow-right" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#contents" class="flex items-center justify-center gap-4 bg-zinc-800 text-white px-12 py-6 rounded-2xl text-2xl font-black hover:bg-zinc-700 transition">
+                            मॉड्यूल्स पहा
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full max-w-sm md:max-w-md lg:max-w-lg perspective-2000">
+                    <div class="absolute -inset-10 bg-emerald-500/10 rounded-full blur-3xl opacity-40"></div>
+                    <div class="book-3d relative rounded-2xl overflow-hidden border border-zinc-800 mx-auto">
+                        <img src="https://i.ibb.co/yn7b2Cz0/a8k1clxpx2du0syyxi6qlg3s4r51.png" alt="द प्रिमल ओएस ब्लूप्रिंट बुक" class="w-full h-auto block">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem -->
+    <section id="about" class="section-padding">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-24 items-center">
+                <div>
+                    <h2 class="text-6xl md:text-8xl font-black text-white mb-12 leading-[1.1] text-3d-white">
+                        तुम्ही एका <span class="text-emerald-500">'ग्लिच्ड'</span> ओएस सोबत जगत आहात.
+                    </h2>
+                    <p class="text-2xl text-zinc-400 mb-12 leading-relaxed">
+                        या हायपर-डिजिटल जगात, तुमचे शरीर "फाईट ऑर फ्लाईट" मोडमध्ये अडकले आहे. उथळ श्वासोच्छ्वास आणि जुनाट चिंता हे तुमच्या उर्जेचा निचरा करणारे 'बग्स' आहेत. डिजिटलकॉन्फविजन्स यावर उपाय सादर करत आहे.
+                    </p>
+                    <div class="space-y-8">
+                        <div class="flex items-center gap-8 p-8 bg-zinc-900/50 rounded-3xl border border-zinc-800 backdrop-blur-sm">
+                            <i data-lucide="battery-low" class="text-red-500 w-12 h-12"></i>
+                            <div>
+                                <h4 class="font-black text-white text-2xl">कमी ऊर्जा</h4>
+                                <p class="text-zinc-500 text-lg">दिवसभर केवळ २०% क्षमतेने काम करणे.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-8 p-8 bg-zinc-900/50 rounded-3xl border border-zinc-800 backdrop-blur-sm">
+                            <i data-lucide="cloud-off" class="text-red-500 w-12 h-12"></i>
+                            <div>
+                                <h4 class="font-black text-white text-2xl">ब्रेन फॉग</h4>
+                                <p class="text-zinc-500 text-lg">लक्ष केंद्रित करण्यात किंवा निर्णय घेण्यात अडचण येणे.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-12 glass-card rounded-[3rem]">
+                        <i data-lucide="zap" class="text-emerald-500 w-14 h-14 mb-8"></i>
+                        <h3 class="text-3xl font-black text-white mb-4">त्वरित स्पष्टता</h3>
+                        <p class="text-zinc-400 text-lg">शरीरातून CO2 बाहेर काढा आणि मेंदूला भरपूर ऑक्सिजन द्या.</p>
+                    </div>
+                    <div class="p-12 glass-card rounded-[3rem] md:mt-16">
+                        <i data-lucide="dna" class="text-emerald-500 w-14 h-14 mb-8"></i>
+                        <h3 class="text-3xl font-black text-white mb-4">डीएनए ऑप्टिमायझेशन</h3>
+                        <p class="text-zinc-400 text-lg">तुमच्या जनुकांना सुरक्षिततेचा संकेत देण्यासाठी एपिजेनेटिक्सचा वापर करा.</p>
+                    </div>
+                    <div class="p-12 glass-card rounded-[3rem]">
+                        <i data-lucide="brain" class="text-emerald-500 w-14 h-14 mb-8"></i>
+                        <h3 class="text-3xl font-black text-white mb-4">न्यूरल रीबूट</h3>
+                        <p class="text-zinc-400 text-lg">'रेस्ट अँड डायजेस्ट' सक्रिय करण्यासाठी वेगस नर्व्हला उत्तेजित करा.</p>
+                    </div>
+                    <div class="p-12 glass-card rounded-[3rem] md:mt-16">
+                        <i data-lucide="shield-check" class="text-emerald-500 w-14 h-14 mb-8"></i>
+                        <h3 class="text-3xl font-black text-white mb-4">इम्युन शील्ड</h3>
+                        <p class="text-zinc-400 text-lg">आजारांविरुद्ध तुमच्या शरीराची नैसर्गिक संरक्षण यंत्रणा मजबूत करा.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contents -->
+    <section id="contents" class="section-padding">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-32">
+                <h2 class="text-7xl md:text-9xl font-black text-white mb-8 text-3d-white">पुस्तकाच्या आत</h2>
+                <p class="text-3xl text-zinc-400">९ परिवर्तनीय धडे. ५९ पानांची शुद्ध बुद्धिमत्ता.</p>
+            </div>
+            
+            <div class="grid gap-8">
+                <div class="group p-12 bg-zinc-900/50 backdrop-blur-md rounded-[2.5rem] border border-zinc-800 flex flex-col md:flex-row md:items-center gap-10 hover:bg-emerald-600 hover:text-white transition-all duration-500">
+                    <span class="text-7xl md:text-8xl font-black text-zinc-800 group-hover:text-white/30 transition-colors">01</span>
+                    <div>
+                        <h3 class="text-4xl font-black mb-4">श्वासाचे छुपे रहस्य</h3>
+                        <p class="text-xl text-zinc-400 group-hover:text-white/80">तुम्ही आयुष्यभर चुकीचा श्वास का घेत आहात आणि तो कसा सुधारावा.</p>
+                    </div>
+                </div>
+                <div class="group p-12 bg-zinc-900/50 backdrop-blur-md rounded-[2.5rem] border border-zinc-800 flex flex-col md:flex-row md:items-center gap-10 hover:bg-emerald-600 hover:text-white transition-all duration-500">
+                    <span class="text-7xl md:text-8xl font-black text-zinc-800 group-hover:text-white/30 transition-colors">02</span>
+                    <div>
+                        <h3 class="text-4xl font-black mb-4">मेंदूचे "स्विच ऑन" बटण</h3>
+                        <p class="text-xl text-zinc-400 group-hover:text-white/80">तुमची सुप्त बुद्धिमत्ता आणि मज्जासंस्थेची क्षमता काही सेकंदात जागृत करा.</p>
+                    </div>
+                </div>
+                <div class="group p-12 bg-zinc-900/50 backdrop-blur-md rounded-[2.5rem] border border-zinc-800 flex flex-col md:flex-row md:items-center gap-10 hover:bg-emerald-600 hover:text-white transition-all duration-500">
+                    <span class="text-7xl md:text-8xl font-black text-zinc-800 group-hover:text-white/30 transition-colors">03</span>
+                    <div>
+                        <h3 class="text-4xl font-black mb-4">डीएनए मास्टर की</h3>
+                        <p class="text-xl text-zinc-400 group-hover:text-white/80">श्वासोच्छ्वासाद्वारे जनुक अभिव्यक्ती आणि जैविक वृद्धत्वावर प्रभाव पाडणे.</p>
+                    </div>
+                </div>
+                <div class="group p-12 bg-zinc-900/50 backdrop-blur-md rounded-[2.5rem] border border-zinc-800 flex flex-col md:flex-row md:items-center gap-10 hover:bg-emerald-600 hover:text-white transition-all duration-500">
+                    <span class="text-7xl md:text-8xl font-black text-zinc-800 group-hover:text-white/30 transition-colors">04</span>
+                    <div>
+                        <h3 class="text-4xl font-black mb-4">५-मिनिटांचे मॅजिक फॉर्म्युले</h3>
+                        <p class="text-xl text-zinc-400 group-hover:text-white/80">तुमची मानसिक स्थिती त्वरित बदलण्यासाठी कृती करण्यायोग्य प्रोटोकॉल.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brief Read Section -->
+    <section id="brief" class="section-padding">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <h2 class="text-6xl md:text-8xl font-black text-white mb-16 text-3d-white">पुस्तकाचे सविस्तर विहंगावलोकन</h2>
+            <button onclick="document.getElementById('a4-modal').style.display='block'" class="inline-flex items-center gap-6 bg-white text-black px-16 py-8 rounded-3xl text-3xl font-black hover:bg-emerald-500 hover:text-white transition-all transform hover:scale-105 shadow-2xl">
+                <i data-lucide="file-text" class="w-10 h-10"></i> सविस्तर रिपोर्ट वाचा
+            </button>
+        </div>
+    </section>
+
+    <!-- A4 Modal -->
+    <div id="a4-modal" onclick="if(event.target === this) this.style.display='none'">
+        <div class="flex justify-end max-w-[210mm] mx-auto mb-4">
+            <button onclick="document.getElementById('a4-modal').style.display='none'" class="text-white bg-red-600 px-6 py-3 rounded-xl font-bold">रिपोर्ट बंद करा</button>
+        </div>
+        <div class="a4-page">
+            <h1 style="font-size: 18pt; margin-bottom: 25px; border-bottom: 3px solid black; padding-bottom: 15px; font-weight: 900; font-family: 'Noto Sans Devanagari';">द प्रिमल ओएस: सर्वसमावेशक जैविक विश्लेषण</h1>
+            
+            <p style="margin-bottom: 20px;">
+                'द प्रिमल ओएस' हे डिजिटलकॉन्फविजन्सचे एक महत्त्वाचे पुस्तक आहे जे तुमच्या शरीरातील सुप्त क्षमता अनलॉक करण्यासाठी डिझाइन केलेले आहे. आधुनिक विज्ञानाच्या मदतीने, आम्ही श्वास घेण्याच्या पद्धतीत बदल करून मेंदूची कार्यक्षमता कशी वाढवता येते, हे सविस्तरपणे मांडले आहे. अनेकदा आपण फुफ्फुसांच्या पूर्ण क्षमतेचा वापर करत नाही, ज्यामुळे शरीरात ऑक्सिजनची कमतरता निर्माण होते आणि त्याचा परिणाम ब्रेन फॉग किंवा थकवा येण्यात होतो. हा दस्तऐवज तुम्हाला त्या जुन्या सवयींपासून मुक्त होण्यास आणि एका नवीन, उत्साही जीवनाकडे नेण्यास मदत करतो.
+            </p>
+
+            <p style="margin-bottom: 20px;">
+                ही ब्लूप्रिंट विशेषतः मज्जासंस्थेच्या (Nervous System) कार्यावर लक्ष केंद्रित करते. आजच्या धावपळीच्या जगात आपले शरीर सतत 'फाईट ऑर फ्लाईट' मोडमध्ये असते, ज्यामुळे मानसिक तणाव वाढतो. 'द प्रिमल ओएस' तुम्हाला तुमची पॅरासिम्पेथेटिक मज्जासंस्था सक्रिय करण्याचे तंत्र शिकवते, ज्यामुळे तुम्ही कठीण परिस्थितीतही शांत आणि एकाग्र राहू शकता. ही तंत्रे केवळ मानसिक शांततेसाठी नाहीत, तर शरीरातील जळजळ (Inflammation) कमी करण्यासाठी आणि रोगप्रतिकारशक्ती वाढवण्यासाठी अत्यंत प्रभावी आहेत.
+            </p>
+
+            <p style="margin-bottom: 20px;">
+                या ५९ पानांच्या मार्गदर्शकामध्ये ९ महत्त्वाचे धडे आहेत जे श्वासाचे विज्ञान, न्यूरल हॅकिंग आणि डीएनए ऑप्टिमायझेशनबद्दल सखोल माहिती देतात. प्रत्येक धडा अशा प्रकारे रचला गेला आहे की तो कोणालाही सहज समजेल आणि दैनंदिन जीवनात त्वरित लागू करता येईल. दिलेले ५-मिनिटांचे मॅजिक फॉर्म्युले कामाच्या ठिकाणी किंवा प्रवासात असताना त्वरित ऊर्जा मिळवण्यासाठी उपयुक्त आहेत. हे केवळ सैद्धांतिक ज्ञान नसून पूर्णपणे कृती-देणारं मॉडेल आहे जे तुमच्या आयुष्यात सकारात्मक बदल घडवून आणते.
+            </p>
+
+            <p style="margin-bottom: 20px;">
+                कार्बन डायऑक्साइड (CO2) सहन करण्याची क्षमता वाढवणे हे उच्च मानसिक आणि शारीरिक सहनशक्तीचे रहस्य आहे. शरीरातील CO2 पातळी संतुलित करण्यासाठी या पुस्तकात विशेष पद्धती स्पष्ट केल्या आहेत. यामुळे रक्ताभिसरण सुधारते आणि मेंदूला होणारा ऑक्सिजनचा पुरवठा अधिक कार्यक्षम होतो. खेळाडू, उद्योजक आणि उच्च कामगिरीची इच्छा असलेल्या प्रत्येकासाठी ही तंत्रे अत्यंत महत्त्वाची आहेत. या पद्धतींवर प्रभुत्व मिळवल्यास निर्णय घेण्याची क्षमता आणि फोकसमध्ये लक्षणीय सुधारणा दिसून येते.
+            </p>
+
+            <p style="margin-bottom: 20px;">
+                शेवटी, 'द प्रिमल ओएस' हे प्राचीन योगिक शहाणपण आणि आधुनिक न्यूरोसायन्स यांचे उत्तम मिश्रण आहे. प्रितम जगताप यांनी अनेक वर्षांच्या संशोधनानंतर ही प्रणाली विकसित केली आहे, ज्यामुळे प्रत्येक व्यक्तीला स्वतःच्या बायोलॉजीवर नियंत्रण मिळवता येते. हे पुस्तक खरेदी करणे केवळ माहिती मिळवणे नसून तुमच्या भविष्यातील आरोग्य आणि मानसिक प्रगतीसाठी केलेली एक मोठी गुंतवणूक आहे. एकदा तुम्ही ही प्रणाली वापरण्यास सुरुवात केली की, तुम्हाला शारीरिक आणि मानसिक दोन्ही स्तरांवर एक वेगळाच बदल जाणवेल जो तुम्हाला यशाच्या शिखराकडे नेईल.
+            </p>
+
+            <div style="margin-top: 50px; border-top: 1px solid #eee; padding-top: 20px; font-style: italic; color: #666; font-size: 9pt;">
+                © 2025 DigitalConfvisions - प्रोप्रायटरी बायोलॉजिकल ऑप्टिमायझेशन ब्लूप्रिंट
+            </div>
+        </div>
+    </div>
+
+    <!-- Author -->
+    <section id="author" class="section-padding bg-zinc-900/40 backdrop-blur-sm">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="flex flex-col lg:flex-row gap-24 items-center">
+                <div class="w-full lg:w-1/2">
+                    <div class="relative">
+                        <div class="absolute -inset-6 bg-emerald-500/20 blur-3xl rounded-full"></div>
+                        <img src="https://i.ibb.co/4Zkrh7yq/yui.jpg" alt="प्रितम जगताप" class="relative rounded-[4rem] grayscale hover:grayscale-0 transition-all duration-700 w-full aspect-square object-cover shadow-2xl">
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <span class="text-emerald-500 font-black tracking-[0.4em] text-lg uppercase mb-8 block">शिल्पकार</span>
+                    <div class="flex flex-wrap items-center gap-6 mb-12">
+                        <h2 class="text-7xl md:text-9xl font-black leading-none text-3d-white">प्रितम जगताप</h2>
+                        <div class="flex gap-4">
+                            <a href="https://www.linkedin.com/in/pritam-jagtap-00010b216" target="_blank" class="bg-[#0077b5] p-4 rounded-2xl text-white hover:scale-110 transition-transform shadow-lg" title="LinkedIn वर कनेक्ट व्हा">
+                                <i data-lucide="linkedin" class="w-8 h-8"></i>
+                            </a>
+                            <a href="https://www.instagram.com/prityaa24?igsh=c3B6b2ptejUwMjF4&utm_source=qr" target="_blank" class="bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] p-4 rounded-2xl text-white hover:scale-110 transition-transform shadow-lg" title="Instagram वर फॉलो करा">
+                                <i data-lucide="instagram" class="w-8 h-8"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <p class="text-3xl text-zinc-400 mb-12 leading-relaxed">
+                        <strong>डिजिटलकॉन्फविजन्सचे</strong> संस्थापक आणि बायोलॉजिकल ऑप्टिमायझेशनमधील तज्ज्ञ. प्रितम यांनी ही ब्लूप्रिंट तयार करण्यासाठी प्राचीन शहाणपण आणि आधुनिक न्यूरोसायन्स यांच्यात समन्वय साधण्यासाठी अनेक वर्षे खर्च केली आहेत.
+                    </p>
+                    <div class="flex items-center gap-8 p-10 bg-zinc-800/50 rounded-3xl border border-zinc-700 backdrop-blur-md">
+                        <div class="w-20 h-20 bg-emerald-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-emerald-900/50">
+                            <i data-lucide="check" class="w-10 h-10"></i>
+                        </div>
+                        <span class="text-2xl font-bold">आजीवन प्रवेश आणि अपडेट्स समाविष्ट</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section-padding">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <div class="p-20 md:p-32 bg-zinc-900/80 backdrop-blur-xl border-[6px] border-emerald-600 rounded-[5rem] shadow-[30px_30px_0px_0px_rgba(16,185,129,0.3)]">
+                <h2 class="text-6xl md:text-8xl font-black text-white mb-10 text-3d-white">तुमच्या उत्क्रांतीमध्ये गुंतवणूक करा</h2>
+                <div class="text-9xl md:text-[12rem] font-black text-emerald-500 mb-12 text-3d-emerald">₹100</div>
+                <p class="text-3xl text-zinc-400 mb-16 font-medium">
+                    डिजिटलकॉन्फविजन्सचे संपूर्ण ५९-पानांचे पुस्तक, सर्व ९ धडे आणि इन्स्टंट-रीबूट प्रोटोकॉल आजच मिळवा.
+                </p>
+                <a href="https://prityaa379.gumroad.com/l/mmetwp" class="block w-full bg-emerald-600 text-white py-10 rounded-[2.5rem] text-4xl font-black hover:bg-emerald-500 transition-all transform hover:scale-[1.02] mb-12 shadow-2xl">
+                    आता पुस्तक मिळवा
+                </a>
+                <div class="flex flex-wrap justify-center gap-12 text-lg font-black uppercase tracking-widest text-zinc-500">
+                    <span class="flex items-center gap-3"><i data-lucide="lock" class="w-6 h-6 text-emerald-500"></i> सुरक्षित पेमेंट</span>
+                    <span class="flex items-center gap-3"><i data-lucide="zap" class="w-6 h-6 text-emerald-500"></i> त्वरित डिलिव्हरी</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-padding">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-6xl font-black text-white text-center mb-24 text-3d-white">प्रश्न?</h2>
+            <div class="grid gap-10">
+                <div class="p-12 bg-zinc-900/50 backdrop-blur-md rounded-[3rem] border border-zinc-800">
+                    <h3 class="text-3xl font-black text-white mb-6">हे पुस्तक नवशिक्यांसाठी आहे का?</h3>
+                    <p class="text-zinc-400 text-xl">हो, नक्कीच. प्रिमल ओएस कोणालाही साध्या व्यायामाद्वारे आपली बायोलॉजी सुधारण्यास मदत करण्यासाठी डिझाइन केले आहे.</p>
+                </div>
+                <div class="p-12 bg-zinc-900/50 backdrop-blur-md rounded-[3rem] border border-zinc-800">
+                    <h3 class="text-3xl font-black text-white mb-6">हे भौतिक पुस्तक आहे का?</h3>
+                    <p class="text-zinc-400 text-xl">हे उच्च दर्जाचे डिजिटल PDF पुस्तक आहे, जे तुम्ही कोणत्याही डिव्हाइसवर त्वरित वाचू शकता.</p>
+                </div>
+                <div class="p-12 bg-zinc-900/50 backdrop-blur-md rounded-[3rem] border border-zinc-800">
+                    <h3 class="text-3xl font-black text-white mb-6">अपडेट्स समाविष्ट आहेत का?</h3>
+                    <p class="text-zinc-400 text-xl">हो. तुम्हाला भविष्यातील सर्व आवृत्त्या आणि आम्ही रिलीज केलेल्या कोणत्याही नवीन बायोहॅकिंग मॉड्यूल्समध्ये आजीवन प्रवेश मिळेल.</p>
+                </div>
+                <div class="p-12 bg-emerald-950/30 backdrop-blur-md rounded-[3rem] border border-emerald-900/50">
+                    <h3 class="text-3xl font-black text-white mb-6">बंडल किंवा पुनर्विक्रीमध्ये रस आहे?</h3>
+                    <p class="text-zinc-400 text-xl mb-8">डिजिटलकॉन्फविजन्सच्या इतर कामांबद्दल, बंडल सवलतींबद्दल किंवा पुनर्विक्रीच्या अधिकारांबद्दल काही प्रश्न आहेत?</p>
+                    <a href="https://wa.me/919370933791?text=नमस्कार%20प्रितम%2C%20मला%20प्रिमल%20ओएस%20बंडल%20बद्दल%20अधिक%20माहिती%20हवी%20आहे." class="inline-flex items-center gap-3 text-emerald-400 text-2xl font-black hover:text-emerald-300 transition">
+                        व्हॉट्सॲपवर चॅट करा <i data-lucide="external-link" class="w-6 h-6"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-24 border-t border-zinc-800 bg-zinc-950/90 backdrop-blur-xl relative z-20">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-4 mb-8">
+                <div class="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center">
+                    <i data-lucide="bot" class="text-white w-6 h-6"></i>
+                </div>
+                <span class="font-heading font-black text-2xl tracking-tighter text-white uppercase">DigitalConfvisions</span>
+            </div>
+            
+            <div class="flex justify-center gap-6 mb-12">
+                <a href="https://www.linkedin.com/in/pritam-jagtap-00010b216" target="_blank" class="text-zinc-400 hover:text-emerald-500 transition-colors">
+                    <i data-lucide="linkedin" class="w-8 h-8"></i>
+                </a>
+                <a href="https://www.instagram.com/prityaa24?igsh=c3B6b2ptejUwMjF4&utm_source=qr" target="_blank" class="text-zinc-400 hover:text-emerald-500 transition-colors">
+                    <i data-lucide="instagram" class="w-8 h-8"></i>
+                </a>
+            </div>
+
+            <p class="text-zinc-500 text-xl mb-8 font-medium">
+                डिजिटलकॉन्फविजन्स द्वारे पुढील पिढीतील निर्माते आणि बायोहॅकर्ससाठी डिझाइन केलेले.
+            </p>
+            <p class="text-zinc-600 font-black text-sm uppercase tracking-[0.5em]">
+                digitalconfvision all right reserve 2025
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html></html>
